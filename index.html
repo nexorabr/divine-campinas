@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Divine by SFC · colares em crochê, Campinas</title>
+<meta name="description" content="Colares em crochê feitos à mão pela Stela, em Campinas. Cada peça é única. Pedidos pelo Direct.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Hanken+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cafe:#2E2621;--cafe-2:#3A302A;--linho:#EFE6D8;--linho-2:#E4D8C5;--menta:#9FD8CC;
+  --f-d:'Italiana',serif;--f-t:'Hanken Grotesk',system-ui,sans-serif;
+  --m:clamp(20px,5vw,80px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cafe);color:var(--linho);font-family:var(--f-t);font-weight:300;font-size:17px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--m)}
+.rot{font-size:12px;font-weight:500;letter-spacing:.2em;text-transform:uppercase}
+.d{font-family:var(--f-d);font-weight:400;line-height:1.02;letter-spacing:-.005em}
+.arco{border-radius:999px 999px 0 0;overflow:hidden}
+.arco img{width:100%;height:100%;object-fit:cover}
+.btn{display:inline-flex;align-items:center;gap:.7em;font:500 13px/1 var(--f-t);letter-spacing:.18em;text-transform:uppercase;text-decoration:none;padding:18px 26px;border:1px solid currentColor;transition:background .3s,color .3s}
+.btn:hover{background:var(--linho);color:var(--cafe)}
+.claro .btn:hover{background:var(--cafe);color:var(--linho)}
+.btn svg{width:14px;height:14px}
+.estrela{color:var(--menta)}
+
+/* topo */
+header{position:absolute;inset:0 0 auto 0;z-index:5}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:88px}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:var(--f-d);font-size:24px}
+.marca svg{width:26px;height:26px}
+header nav a{font-size:12px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid rgba(239,230,216,.4);padding-bottom:3px}
+
+.hero{min-height:100vh;min-height:100svh;display:grid;align-items:end;padding:120px 0 0}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,6vw,96px);align-items:end;width:100%}
+.hero .txt{padding-bottom:clamp(48px,9vh,110px)}
+.hero h1{font-size:clamp(48px,7.4vw,112px);margin:22px 0 30px}
+.hero h1 em{font-style:normal;color:var(--menta)}
+.hero p.lead{max-width:30ch;font-size:19px;color:rgba(239,230,216,.82);margin-bottom:36px}
+.hero .janela{position:relative;aspect-ratio:9/14;width:100%;max-width:520px;justify-self:end}
+.hero .janela::before{content:"";position:absolute;inset:-14px -14px 0 -14px;border:1px solid rgba(159,216,204,.45);border-bottom:0;border-radius:999px 999px 0 0}
+.hero .janela .arco{position:absolute;inset:0}
+
+/* faixa */
+.faixa{padding:clamp(72px,10vw,140px) 0 0}
+.faixa figure{position:relative}
+.faixa img{width:100%;aspect-ratio:16/8;object-fit:cover;object-position:70% 50%}
+.faixa figcaption{display:flex;justify-content:space-between;gap:24px;padding-top:18px;color:rgba(239,230,216,.7);font-size:14px}
+
+/* altar */
+.claro{background:var(--linho);color:var(--cafe)}
+.altar{padding:clamp(80px,11vw,160px) 0}
+.altar .cab{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:clamp(40px,6vw,80px)}
+.altar h2{font-size:clamp(42px,5.6vw,84px)}
+.altar .cab>p{max-width:40ch;justify-self:end}
+.palco{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
+.palco .grande{aspect-ratio:3/4;max-width:500px;width:100%;background:var(--linho-2)}
+.palco .grande img{transition:opacity .45s}
+.palco .info .rot{opacity:.65}
+.palco h3{font-size:clamp(36px,4.2vw,60px);margin:14px 0 18px}
+.palco .desc{max-width:36ch;margin-bottom:26px}
+.palco .preco{font-family:var(--f-d);font-size:40px;margin-bottom:6px}
+.palco .obs{font-size:14px;opacity:.7;margin-bottom:30px}
+.nichos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));max-width:860px;gap:clamp(10px,1.6vw,20px);margin-top:clamp(40px,6vw,72px);border-top:1px solid rgba(46,38,33,.2);padding-top:28px}
+.nicho{background:none;border:0;cursor:pointer;text-align:left;color:inherit;font:inherit}
+.nicho .arco{aspect-ratio:3/4;background:var(--linho-2);outline:1px solid transparent;outline-offset:4px;transition:outline-color .3s,opacity .3s;opacity:.55}
+.nicho span{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;margin-top:10px;opacity:.6}
+.nicho[aria-pressed="true"] .arco{opacity:1;outline-color:var(--cafe)}
+.nicho[aria-pressed="true"] span{opacity:1}
+.nicho:hover .arco{opacity:1}
+.nicho:focus-visible{outline:2px solid var(--cafe);outline-offset:6px}
+
+/* fios */
+.fios{padding:clamp(80px,11vw,160px) 0}
+.fios .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(40px,7vw,120px);align-items:center}
+.fios .arco{aspect-ratio:9/15;max-width:420px}
+.fios h2{font-size:clamp(40px,5vw,76px);margin:18px 0 34px}
+.fios ol{list-style:none;border-top:1px solid rgba(239,230,216,.2)}
+.fios li{display:grid;grid-template-columns:56px 1fr;gap:20px;align-items:center;padding:22px 0;border-bottom:1px solid rgba(239,230,216,.2)}
+.fios li i{width:44px;height:44px;border-radius:50%;display:block}
+.fios li b{font-family:var(--f-d);font-weight:400;font-size:28px;display:block;line-height:1.1}
+.fios li small{font-size:15px;color:rgba(239,230,216,.72)}
+
+/* pedir */
+.pedir{padding:clamp(80px,11vw,150px) 0}
+.pedir .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,110px);align-items:start}
+.pedir h2{font-size:clamp(40px,5vw,76px)}
+.pedir ol{list-style:none;counter-reset:p}
+.pedir li{counter-increment:p;display:grid;grid-template-columns:64px 1fr;padding:22px 0;border-top:1px solid rgba(46,38,33,.2)}
+.pedir li::before{content:counter(p);font-family:var(--f-d);font-size:40px;line-height:1}
+.pedir li b{font-weight:500;display:block;margin-bottom:4px}
+.pedir .btn{margin-top:34px}
+
+footer{padding:64px 0 48px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;font-size:14px;color:rgba(239,230,216,.7)}
+footer .marca{color:var(--linho)}
+
+.sobe{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s ease}
+.sobe.vis{opacity:1;transform:none}
+.hero .janela .arco img{animation:luz 2.4s ease both}
+@keyframes luz{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .sobe{opacity:1;transform:none}
+}
+
+@media (max-width:860px){
+  body{font-size:16px}
+  .hero{padding-top:100px;min-height:auto}
+  .hero .wrap{grid-template-columns:1fr;gap:8px}
+  .hero .janela{justify-self:center;max-width:340px;order:-1}
+  .hero .txt{padding-bottom:64px;padding-top:28px}
+  .hero h1{margin:16px 0 22px}
+  .faixa img{aspect-ratio:4/3}
+  .faixa figcaption{flex-direction:column;gap:4px}
+  .altar .cab,.palco,.fios .wrap,.pedir .wrap{grid-template-columns:1fr}
+  .altar .cab>p{justify-self:start}
+  .palco .grande{max-width:none}
+  .nichos{gap:8px}
+  .nicho span{font-size:10px;letter-spacing:.08em}
+  .fios .arco{max-width:300px;margin:0 auto}
+  header nav a{letter-spacing:.14em}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="estrela" viewBox="0 0 100 100">
+    <g fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round">
+      <path d="M50 6 C56 26 60 34 50 44 C40 34 44 26 50 6Z"/>
+      <path d="M50 6 C56 26 60 34 50 44 C40 34 44 26 50 6Z" transform="rotate(72 50 52)"/>
+      <path d="M50 6 C56 26 60 34 50 44 C40 34 44 26 50 6Z" transform="rotate(144 50 52)"/>
+      <path d="M50 6 C56 26 60 34 50 44 C40 34 44 26 50 6Z" transform="rotate(216 50 52)"/>
+      <path d="M50 6 C56 26 60 34 50 44 C40 34 44 26 50 6Z" transform="rotate(288 50 52)"/>
+      <circle cx="50" cy="52" r="6"/>
+    </g>
+  </symbol>
+  <symbol id="seta" viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#"><svg class="estrela"><use href="#estrela"/></svg>Divine by SFC</a>
+    <nav><a href="#pecas">As peças</a></nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="txt">
+      <p class="rot">Colares em crochê · Campinas-SP</p>
+      <h1 class="d">Cada colar existe <em>uma</em> vez só.</h1>
+      <p class="lead">Fio, pérola e cristal trabalhados à mão pela Stela, ponto por ponto. Quando uma peça sai, não volta igual.</p>
+      <a class="btn" href="#pecas">Ver as peças <svg><use href="#seta"/></svg></a>
+    </div>
+    <div class="janela"><div class="arco"><img src="img/tres-fios.jpg" alt="Três colares de crochê pendurados lado a lado: amarelo com argola, preto de várias voltas e cru com pérolas" fetchpriority="high"></div></div>
+  </div>
+</section>
+
+<section class="faixa">
+  <div class="wrap">
+    <figure class="sobe">
+      <img src="img/hero.jpg" alt="Colar amarelo em crochê com cristais, argola e borla, deitado numa faixa de luz" loading="lazy">
+      <figcaption><span>Colar com cristal e borla, fio amarelo.</span><span>Peça única</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="claro altar" id="pecas">
+  <div class="wrap">
+    <div class="cab">
+      <div><p class="rot">O altar</p><h2 class="d">Cinco peças, uma de cada.</h2></div>
+      <p>Toque num nicho para ver a peça. Gostou? Manda o nome dela no Direct e a Stela te responde.</p>
+    </div>
+    <div class="palco">
+      <div class="grande arco"><img id="p-img" src="img/usado-perolas.jpg" alt=""></div>
+      <div class="info" aria-live="polite">
+        <p class="rot" id="p-fio">Fio amarelo · pérolas</p>
+        <h3 class="d" id="p-nome">Colar de pérolas com argola</h3>
+        <p class="desc" id="p-desc">Várias voltas de fio amarelo salpicadas de pérolas, presas numa argola de crochê com pérolas pendendo.</p>
+        <p class="preco" id="p-preco">R$ 85</p>
+        <p class="obs">Peça única. Pergunte se ainda está disponível.</p>
+        <a class="btn" id="p-link" href="https://ig.me/m/stelaferrazcolnaghi" target="_blank" rel="noopener">Pedir no Direct <svg><use href="#seta"/></svg></a>
+      </div>
+    </div>
+    <div class="nichos" role="group" aria-label="Escolha a peça"></div>
+  </div>
+</section>
+
+<section class="fios">
+  <div class="wrap">
+    <div class="arco sobe"><img src="img/argola-macro.jpg" alt="Argola dourada de crochê vista de perto, com os pontos à mostra" loading="lazy"></div>
+    <div>
+      <p class="rot">Os fios</p>
+      <h2 class="d">Três cores de fio, nenhuma peça repetida.</h2>
+      <ol>
+        <li><i style="background:#D9A928"></i><div><b>Amarelo</b><small>Com pérola, com cristal, com argola e borla.</small></div></li>
+        <li><i style="background:#141110;box-shadow:inset 0 0 0 1px rgba(239,230,216,.35)"></i><div><b>Preto</b><small>Várias voltas, ponto fechado com brilho.</small></div></li>
+        <li><i style="background:#EDE4D3"></i><div><b>Cru</b><small>Leve, com pérolas grandes espaçadas.</small></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="claro pedir">
+  <div class="wrap">
+    <div><p class="rot">Como pedir</p><h2 class="d">Do nicho para o seu pescoço.</h2></div>
+    <div>
+      <ol>
+        <li><div><b>Escolha a peça</b>No altar aqui em cima, ou nos posts do Instagram.</div></li>
+        <li><div><b>Manda o nome no Direct</b>A Stela confirma se ela ainda está disponível.</div></li>
+        <li><div><b>Combina o resto com ela</b>Pagamento e retirada, tudo pela conversa.</div></li>
+      </ol>
+      <a class="btn" href="https://ig.me/m/stelaferrazcolnaghi" target="_blank" rel="noopener">Abrir o Direct <svg><use href="#seta"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="marca" href="#"><svg class="estrela"><use href="#estrela"/></svg>Divine by SFC</a>
+    <span>Artesanato em crochê · Campinas-SP · <a href="https://www.instagram.com/stelaferrazcolnaghi/" target="_blank" rel="noopener">@stelaferrazcolnaghi</a></span>
+  </div>
+</footer>
+
+<script>
+const pecas=[
+ {img:"usado-perolas",fio:"Fio amarelo · pérolas",nome:"Colar de pérolas com argola",curto:"Pérolas",desc:"Várias voltas de fio amarelo salpicadas de pérolas, presas numa argola de crochê com pérolas pendendo.",preco:85},
+ {img:"preto",fio:"Fio preto",nome:"Colar preto de voltas",curto:"Preto",desc:"Muitas voltas de crochê fechado em fio preto com brilho. Volumoso e leve ao mesmo tempo.",preco:65},
+ {img:"perolas-branco",fio:"Fio cru · pérolas",nome:"Colar cru com pérolas",curto:"Cru",desc:"Fio cru em ponto de pipoca, com pérolas grandes espaçadas ao longo do colar comprido.",preco:68},
+ {img:"hero",pos:"76% 50%",fio:"Fio amarelo · cristais",nome:"Colar com cristal e borla",curto:"Cristal",desc:"Fio amarelo com cristais, uma argola grande bordada de cristais e uma borla no fim.",preco:95},
+ {img:"argola-macro",fio:"Fio amarelo · argola",nome:"Colar argola",curto:"Argola",desc:"Duas tranças de crochê terminando numa argola de fio dourado com borda trabalhada.",preco:70}
+];
+const box=document.querySelector('.nichos'),img=document.getElementById('p-img');
+function mostra(i){
+  const p=pecas[i];
+  img.style.opacity=0;
+  setTimeout(()=>{img.src='img/'+p.img+'.jpg';img.style.objectPosition=p.pos||'50% 50%';img.alt=p.nome;img.style.opacity=1},matchMedia('(prefers-reduced-motion:reduce)').matches?0:220);
+  document.getElementById('p-fio').textContent=p.fio;
+  document.getElementById('p-nome').textContent=p.nome;
+  document.getElementById('p-desc').textContent=p.desc;
+  document.getElementById('p-preco').textContent='R$ '+p.preco;
+  box.querySelectorAll('.nicho').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+}
+pecas.forEach((p,i)=>{
+  const b=document.createElement('button');b.className='nicho';b.type='button';
+  b.innerHTML='<div class="arco"><img src="img/'+p.img+'.jpg" alt="" loading="lazy" style="object-position:'+(p.pos||'50% 50%')+'"></div><span>'+p.curto+'</span>';
+  b.onclick=()=>mostra(i);box.appendChild(b);
+});
+mostra(0);img.alt=pecas[0].nome;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.sobe').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
